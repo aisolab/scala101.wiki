@@ -4,7 +4,7 @@
 1. [스칼라는 어떠한 언어인가?](https://github.com/aisolab/scala101/wiki/01-1.-%EC%8A%A4%EC%B9%BC%EB%9D%BC%EB%8A%94-%EC%96%B4%EB%96%A0%ED%95%9C-%EC%96%B8%EC%96%B4%EC%9D%B8%EA%B0%80%3F)
 2. JDK 설치하기
 3. Scala IDE 설치
-4. Hello World!
+4. [Hello World!](https://github.com/aisolab/scala101/wiki/01-4.-Hello-World!)
 5. 스칼라 워크시트 사용하기
 ### 2. 변수다루기
 1. [변수 선언]()
