@@ -1,5 +1,5 @@
 # 스칼라 기초
-- [누구나 쉽게 스칼라 + 플레이](http://www.hanbit.co.kr/store/books/look.php?p_code=B3093563566) 서적의 스칼라 파트를 정리한 내용
+- [누구나 쉽게 스칼라 + 플레이](http://www.hanbit.co.kr/store/books/look.php?p_code=B3093563566) 서적의 스칼라 파트를 주로, [Tour of Scala](https://docs.scala-lang.org/ko/tour/tour-of-scala.html) 부로 참고하여 정리한 내용
 ### 1. 스칼라 준비하기
 1. [스칼라는 어떠한 언어인가?](https://github.com/aisolab/scala101/wiki/01-1.-%EC%8A%A4%EC%B9%BC%EB%9D%BC%EB%8A%94-%EC%96%B4%EB%96%A0%ED%95%9C-%EC%96%B8%EC%96%B4%EC%9D%B8%EA%B0%80%3F)
 2. JDK 설치하기
