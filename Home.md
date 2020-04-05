@@ -9,3 +9,4 @@
 ### 2. 변수다루기
 1. [변수 선언](https://github.com/aisolab/scala101/wiki/02-1.-%EB%B3%80%EC%88%98-%EC%84%A0%EC%96%B8)
 2. [기본자료형과 참조 자료형](https://github.com/aisolab/scala101/wiki/02-2.-%EA%B8%B0%EB%B3%B8%EC%9E%90%EB%A3%8C%ED%98%95%EA%B3%BC-%EC%B0%B8%EC%A1%B0%EC%9E%90%EB%A3%8C%ED%98%95)
+3. [type 예약어를 이용해 자료형 별칭화]()
