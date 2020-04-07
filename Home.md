@@ -13,7 +13,7 @@
 #### 3. 조건문과 반복문
 1. [조건문: if / else](https://github.com/aisolab/scala101/wiki/03-1.-%EC%A1%B0%EA%B1%B4%EB%AC%B8:-if---else)
 2. [반복문: for]()
-3. [반복문: while과 do while]()
+3. [반복문: while과 do while](https://github.com/aisolab/scala101/wiki/03-3.--%EB%B0%98%EB%B3%B5%EB%AC%B8:-while%EA%B3%BC-do-while)
 4. [반복문: 이중 for]()
 5. [반복문: 조건이 있는 반복]()
 6. [반복문: 인덱스가 있는 for문]()
