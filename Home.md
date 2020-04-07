@@ -11,7 +11,7 @@
 2. [기본자료형과 참조 자료형](https://github.com/aisolab/scala101/wiki/02-2.-%EA%B8%B0%EB%B3%B8%EC%9E%90%EB%A3%8C%ED%98%95%EA%B3%BC-%EC%B0%B8%EC%A1%B0%EC%9E%90%EB%A3%8C%ED%98%95)
 3. [type 예약어를 이용해 자료형 별칭화]()
 #### 3. 조건문과 반복문
-1. [조건문: if / else]()
+1. [조건문: if / else](https://github.com/aisolab/scala101/wiki/03-1.-%EC%A1%B0%EA%B1%B4%EB%AC%B8:-if---else)
 2. [반복문: for]()
 3. [반복문: while과 do while]()
 4. [반복문: 이중 for]()
