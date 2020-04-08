@@ -19,7 +19,7 @@
 6. [반복문: 인덱스가 있는 for문](https://github.com/aisolab/scala101/wiki/03-6.-%EB%B0%98%EB%B3%B5%EB%AC%B8:-%EC%9D%B8%EB%8D%B1%EC%8A%A4%EA%B0%80-%EC%9E%88%EB%8A%94-for-%EB%AC%B8)
 ### 4. 클래스 / 객체 / 트레이트
 1. 객체지향 프로그래밍
-2. [클래스와 객체]()
+2. [클래스와 객체](https://github.com/aisolab/scala101/wiki/04-2.-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80-%EA%B0%9D%EC%B2%B4)
 3. [상속]()
 4. [트레이트와 추상클래스]()
 5. [트레이트 쌓기]()
