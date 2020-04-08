@@ -10,10 +10,16 @@
 1. [변수 선언](https://github.com/aisolab/scala101/wiki/02-1.-%EB%B3%80%EC%88%98-%EC%84%A0%EC%96%B8)
 2. [기본자료형과 참조 자료형](https://github.com/aisolab/scala101/wiki/02-2.-%EA%B8%B0%EB%B3%B8%EC%9E%90%EB%A3%8C%ED%98%95%EA%B3%BC-%EC%B0%B8%EC%A1%B0%EC%9E%90%EB%A3%8C%ED%98%95)
 3. [type 예약어를 이용해 자료형 별칭화]()
-#### 3. 조건문과 반복문
+### 3. 조건문과 반복문
 1. [조건문: if / else](https://github.com/aisolab/scala101/wiki/03-1.-%EC%A1%B0%EA%B1%B4%EB%AC%B8:-if---else)
 2. [반복문: for](https://github.com/aisolab/scala101/wiki/03-2.-%EB%B0%98%EB%B3%B5%EB%AC%B8:-for)
 3. [반복문: while과 do while](https://github.com/aisolab/scala101/wiki/03-3.--%EB%B0%98%EB%B3%B5%EB%AC%B8:-while%EA%B3%BC-do-while)
 4. [반복문: 이중 for](https://github.com/aisolab/scala101/wiki/03-4.-%EC%9D%B4%EC%A4%91-for)
 5. [반복문: 조건이 있는 반복](https://github.com/aisolab/scala101/wiki/03-5.-%EB%B0%98%EB%B3%B5%EB%AC%B8:-%EC%A1%B0%EA%B1%B4%EC%9D%B4-%EC%9E%88%EB%8A%94-%EB%B0%98%EB%B3%B5)
 6. [반복문: 인덱스가 있는 for문](https://github.com/aisolab/scala101/wiki/03-6.-%EB%B0%98%EB%B3%B5%EB%AC%B8:-%EC%9D%B8%EB%8D%B1%EC%8A%A4%EA%B0%80-%EC%9E%88%EB%8A%94-for-%EB%AC%B8)
+### 4. 클래스 / 객체 / 트레이트
+1. [객체지향 프로그래밍]()
+2. [클래스와 객체]()
+3. [상속]()
+4. [트레이트와 추상클래스]()
+5. [트레이트 쌓기]()
