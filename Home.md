@@ -18,7 +18,7 @@
 5. [반복문: 조건이 있는 반복](https://github.com/aisolab/scala101/wiki/03-5.-%EB%B0%98%EB%B3%B5%EB%AC%B8:-%EC%A1%B0%EA%B1%B4%EC%9D%B4-%EC%9E%88%EB%8A%94-%EB%B0%98%EB%B3%B5)
 6. [반복문: 인덱스가 있는 for문](https://github.com/aisolab/scala101/wiki/03-6.-%EB%B0%98%EB%B3%B5%EB%AC%B8:-%EC%9D%B8%EB%8D%B1%EC%8A%A4%EA%B0%80-%EC%9E%88%EB%8A%94-for-%EB%AC%B8)
 ### 4. 클래스 / 객체 / 트레이트
-1. [객체지향 프로그래밍]()
+1. 객체지향 프로그래밍
 2. [클래스와 객체]()
 3. [상속]()
 4. [트레이트와 추상클래스]()
