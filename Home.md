@@ -20,6 +20,6 @@
 ### 4. 클래스 / 객체 / 트레이트
 1. 객체지향 프로그래밍
 2. [클래스와 객체](https://github.com/aisolab/scala101/wiki/04-2.-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80-%EA%B0%9D%EC%B2%B4)
-3. [상속]()
+3. [상속](https://github.com/aisolab/scala101/wiki/04-3.-%EC%83%81%EC%86%8D)
 4. [트레이트와 추상클래스]()
 5. [트레이트 쌓기]()
