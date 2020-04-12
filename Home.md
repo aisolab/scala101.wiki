@@ -9,7 +9,7 @@
 ### 2. 변수다루기
 1. [변수 선언](https://github.com/aisolab/scala101/wiki/02-1.-%EB%B3%80%EC%88%98-%EC%84%A0%EC%96%B8)
 2. [기본자료형과 참조 자료형](https://github.com/aisolab/scala101/wiki/02-2.-%EA%B8%B0%EB%B3%B8%EC%9E%90%EB%A3%8C%ED%98%95%EA%B3%BC-%EC%B0%B8%EC%A1%B0%EC%9E%90%EB%A3%8C%ED%98%95)
-3. [type 예약어를 이용해 자료형 별칭화]()
+3. [type 예약어를 이용해 자료형 별칭화](https://github.com/aisolab/scala101/wiki/02-3.-type-%EC%98%88%EC%95%BD%EC%96%B4%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9E%90%EB%A3%8C%ED%98%95-%EB%B3%84%EC%B9%AD%ED%99%94)
 ### 3. 조건문과 반복문
 1. [조건문: if / else](https://github.com/aisolab/scala101/wiki/03-1.-%EC%A1%B0%EA%B1%B4%EB%AC%B8:-if---else)
 2. [반복문: for](https://github.com/aisolab/scala101/wiki/03-2.-%EB%B0%98%EB%B3%B5%EB%AC%B8:-for)
