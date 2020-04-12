@@ -24,7 +24,7 @@
 4. [트레이트와 추상클래스](https://github.com/aisolab/scala101/wiki/04-4.-%ED%8A%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%EC%99%80-%EC%B6%94%EC%83%81%ED%81%B4%EB%9E%98%EC%8A%A4)
 5. [트레이트 쌓기](https://github.com/aisolab/scala101/wiki/04-5.-%ED%8A%B8%EB%A0%88%EC%9D%B4%ED%8A%B8-%EC%8C%93%EA%B8%B0)
 ### 5. 함수
-1. [왜 함수형 언어인가?]()
+1. 왜 함수형 언어인가?
 2. [스칼라의 함수]()
 3. [함수 정의]()
 4. [CALL-BY-NAME 함수]()
