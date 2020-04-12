@@ -22,4 +22,4 @@
 2. [클래스와 객체](https://github.com/aisolab/scala101/wiki/04-2.-%ED%81%B4%EB%9E%98%EC%8A%A4%EC%99%80-%EA%B0%9D%EC%B2%B4)
 3. [상속](https://github.com/aisolab/scala101/wiki/04-3.-%EC%83%81%EC%86%8D)
 4. [트레이트와 추상클래스](https://github.com/aisolab/scala101/wiki/04-4.-%ED%8A%B8%EB%A0%88%EC%9D%B4%ED%8A%B8%EC%99%80-%EC%B6%94%EC%83%81%ED%81%B4%EB%9E%98%EC%8A%A4)
-5. [트레이트 쌓기]()
+5. [트레이트 쌓기](https://github.com/aisolab/scala101/wiki/04-5.-%ED%8A%B8%EB%A0%88%EC%9D%B4%ED%8A%B8-%EC%8C%93%EA%B8%B0)
