@@ -25,7 +25,7 @@
 5. [트레이트 쌓기](https://github.com/aisolab/scala101/wiki/04-5.-%ED%8A%B8%EB%A0%88%EC%9D%B4%ED%8A%B8-%EC%8C%93%EA%B8%B0)
 ### 5. 함수
 1. 왜 함수형 언어인가?
-2. [스칼라의 함수]()
+2. [스칼라의 함수](https://github.com/aisolab/scala101/wiki/05-2.-%EC%8A%A4%EC%B9%BC%EB%9D%BC%EC%9D%98-%ED%95%A8%EC%88%98)
 3. [함수 정의]()
 4. [CALL-BY-NAME 함수]()
 5. [함수의 일부 인수 고정하기 (부분 적용 함수)]()
