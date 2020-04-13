@@ -27,7 +27,7 @@
 1. 왜 함수형 언어인가?
 2. [스칼라의 함수](https://github.com/aisolab/scala101/wiki/05-2.-%EC%8A%A4%EC%B9%BC%EB%9D%BC%EC%9D%98-%ED%95%A8%EC%88%98)
 3. [함수 정의](https://github.com/aisolab/scala101/wiki/05-3.-%ED%95%A8%EC%88%98-%EC%A0%95%EC%9D%98)
-4. [CALL-BY-NAME 함수]()
+4. [CALL-BY-NAME 함수](https://github.com/aisolab/scala101/wiki/05-4.-CALL-BY-NAME-%ED%95%A8%EC%88%98)
 5. [함수의 일부 인수 고정하기 (부분 적용 함수)](https://github.com/aisolab/scala101/wiki/05-5.-%ED%95%A8%EC%88%98%EC%9D%98-%EC%9D%BC%EB%B6%80-%EC%9D%B8%EC%88%98-%EA%B3%A0%EC%A0%95%ED%95%98%EA%B8%B0-(%EB%B6%80%EB%B6%84-%EC%A0%81%EC%9A%A9-%ED%95%A8%EC%88%98))
 6. [=>를 이용한 함수 표현식]()
 7. [함수 표현식의 예]()
