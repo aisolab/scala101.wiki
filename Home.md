@@ -33,5 +33,5 @@
 7. [함수 표현식의 예](https://github.com/aisolab/scala101/wiki/05-7.-%ED%95%A8%EC%88%98-%ED%91%9C%ED%98%84%EC%8B%9D%EC%9D%98-%EC%98%88)
 8. [매개변수가 여러 개인 함수](https://github.com/aisolab/scala101/wiki/05-8.-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%EA%B0%80-%EC%97%AC%EB%9F%AC-%EA%B0%9C%EC%9D%B8-%ED%95%A8%EC%88%98)
 9. [매개변수의 기본값 설정](https://github.com/aisolab/scala101/wiki/05-9.-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%EC%9D%98-%EA%B8%B0%EB%B3%B8%EA%B0%92-%EC%84%A4%EC%A0%95)
-10. [apply()]()
+10. [apply()](https://github.com/aisolab/scala101/wiki/05-10.-apply())
 11. [implicit 함수]()
