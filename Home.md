@@ -35,3 +35,32 @@
 9. [매개변수의 기본값 설정](https://github.com/aisolab/scala101/wiki/05-9.-%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%EC%9D%98-%EA%B8%B0%EB%B3%B8%EA%B0%92-%EC%84%A4%EC%A0%95)
 10. [apply()](https://github.com/aisolab/scala101/wiki/05-10.-apply())
 11. [implicit 함수](https://github.com/aisolab/scala101/wiki/05-11.-implicit-%ED%95%A8%EC%88%98)
+### 6. 패턴 매칭
+1. 패턴 매칭이란?
+2. [기본 자료형 패턴 매칭]()
+3. [객체 패턴 매칭]()
+4. [Extractor로 패턴 매칭 이해하기]()
+### 7. 컬렉션
+1. [배열]()
+2. [리스트]()
+3. [맵]()
+4. [집합]()
+5. [튜플]()
+6. [옵션]()
+7. [시퀀스]()
+8. [이터레이터]()
+### 8. 함수 컴비네이터
+1. [map(), foreach()]()
+2. [filter(), filterNot()]()
+3. [foldLeft(), foldRight()]()
+4. [:::(), zip(), unzip()]
+5. [find()]()
+6. [drop(), dropWhile()]()
+7. [flatten()]()
+### 9. 기타 중요 문법
+1. [변경불가능하게 컬렉션 이용하기]()
+2. [예외처리]()
+3. [사용자 입력]()
+4. [Either]()
+5. [파일 입출력]()
+6. [접근 제한자]()
