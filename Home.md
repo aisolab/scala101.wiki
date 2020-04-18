@@ -53,7 +53,7 @@
 1. [map(), foreach()]()
 2. [filter(), filterNot()]()
 3. [foldLeft(), foldRight()]()
-4. [:::(), zip(), unzip()]
+4. [:::(), zip(), unzip()]()
 5. [find()]()
 6. [drop(), dropWhile()]()
 7. [flatten()]()
