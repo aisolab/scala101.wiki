@@ -38,7 +38,7 @@
 ### 6. 패턴 매칭
 1. [패턴 매칭이란?](https://github.com/aisolab/scala101/wiki/06-1.-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD%EC%9D%B4%EB%9E%80%3F)
 2. [기본 자료형 패턴 매칭](https://github.com/aisolab/scala101/wiki/06-2.-%EA%B8%B0%EB%B3%B8-%EC%9E%90%EB%A3%8C%ED%98%95-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD)
-3. [객체 패턴 매칭]()
+3. [객체 패턴 매칭](https://github.com/aisolab/scala101/wiki/06-3.-%EA%B0%9D%EC%B2%B4-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD)
 4. [Extractor로 패턴 매칭 이해하기]()
 ### 7. 컬렉션
 1. [배열]()
