@@ -36,7 +36,7 @@
 10. [apply()](https://github.com/aisolab/scala101/wiki/05-10.-apply())
 11. [implicit 함수](https://github.com/aisolab/scala101/wiki/05-11.-implicit-%ED%95%A8%EC%88%98)
 ### 6. 패턴 매칭
-1. [패턴 매칭이란?]()
+1. [패턴 매칭이란?](https://github.com/aisolab/scala101/wiki/06-1.-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD%EC%9D%B4%EB%9E%80%3F)
 2. [기본 자료형 패턴 매칭]()
 3. [객체 패턴 매칭]()
 4. [Extractor로 패턴 매칭 이해하기]()
