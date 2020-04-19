@@ -41,7 +41,7 @@
 3. [객체 패턴 매칭](https://github.com/aisolab/scala101/wiki/06-3.-%EA%B0%9D%EC%B2%B4-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD)
 4. [Extractor로 패턴 매칭 이해하기](https://github.com/aisolab/scala101/wiki/06-4.-Extractor%EB%A1%9C-%ED%8C%A8%ED%84%B4-%EB%A7%A4%EC%B9%AD-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0)
 ### 7. 컬렉션
-1. [배열]()
+1. [배열](https://github.com/aisolab/scala101/wiki/07-1.-%EB%B0%B0%EC%97%B4)
 2. [리스트]()
 3. [맵]()
 4. [집합]()
