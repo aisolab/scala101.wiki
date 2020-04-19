@@ -46,7 +46,7 @@
 3. [맵](https://github.com/aisolab/scala101/wiki/07-3.-%EB%A7%B5)
 4. [집합](https://github.com/aisolab/scala101/wiki/07-4.-%EC%A7%91%ED%95%A9)
 5. [튜플](https://github.com/aisolab/scala101/wiki/07-5.-%ED%8A%9C%ED%94%8C)
-6. [옵션]()
+6. [옵션](https://github.com/aisolab/scala101/wiki/07-6.-%EC%98%B5%EC%85%98)
 7. [시퀀스]()
 8. [이터레이터]()
 ### 8. 함수 컴비네이터
