@@ -48,7 +48,7 @@
 5. [튜플](https://github.com/aisolab/scala101/wiki/07-5.-%ED%8A%9C%ED%94%8C)
 6. [옵션](https://github.com/aisolab/scala101/wiki/07-6.-%EC%98%B5%EC%85%98)
 7. [시퀀스](https://github.com/aisolab/scala101/wiki/07-7.-%EC%8B%9C%ED%80%80%EC%8A%A4-(%EB%AF%B8%EC%99%84%EB%A3%8C))
-8. [이터레이터]()
+8. [이터레이터](https://github.com/aisolab/scala101/wiki/07-8.-%EC%9D%B4%ED%84%B0%EB%A0%88%EC%9D%B4%ED%84%B0)
 ### 8. 함수 컴비네이터
 1. [map(), foreach()]()
 2. [filter(), filterNot()]()
