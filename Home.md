@@ -53,7 +53,7 @@
 1. [map(), foreach()](https://github.com/aisolab/scala101/wiki/08-1.-map(),-foreach())
 2. [filter(), filterNot()](https://github.com/aisolab/scala101/wiki/08-2.-filter(),-filterNot())
 3. [foldLeft(), foldRight()](https://github.com/aisolab/scala101/wiki/08-3.-foldLeft(),-foldRight())
-4. [:::(), zip(), unzip()]()
+4. [:::(), zip(), unzip()](https://github.com/aisolab/scala101/wiki/08-4.-:::(),-zip(),-unzip())
 5. [find()]()
 6. [drop(), dropWhile()]()
 7. [flatten()]()
