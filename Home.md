@@ -56,7 +56,7 @@
 4. [:::(), zip(), unzip()](https://github.com/aisolab/scala101/wiki/08-4.-:::(),-zip(),-unzip())
 5. [find()](https://github.com/aisolab/scala101/wiki/08-5.-find())
 6. [drop(), dropWhile()](https://github.com/aisolab/scala101/wiki/08-6.-drop(),-dropWhile())
-7. [flatten()]()
+7. [flatten()](https://github.com/aisolab/scala101/wiki/08-7.-flatten())
 ### 9. 기타 중요 문법
 1. [변경불가능하게 컬렉션 이용하기]()
 2. [예외처리]()
