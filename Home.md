@@ -63,4 +63,4 @@
 3. [사용자 입력](https://github.com/aisolab/scala101/wiki/09-3.-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9E%85%EB%A0%A5)
 4. [Either](https://github.com/aisolab/scala101/wiki/09-4.-%EC%95%84%EC%9D%B4%EB%8D%94)
 5. [파일 입출력](https://github.com/aisolab/scala101/wiki/09-5.-%ED%8C%8C%EC%9D%BC-%EC%9E%85%EC%B6%9C%EB%A0%A5)
-6. [접근 제한자]()
+6. [접근 제한자](https://github.com/aisolab/scala101/wiki/09-6.-%EC%A0%91%EA%B7%BC-%EC%A0%9C%ED%95%9C%EC%9E%90)
