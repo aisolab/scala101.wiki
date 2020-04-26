@@ -60,7 +60,7 @@
 ### 9. 기타 중요 문법
 1. [변경불가능하게 컬렉션 이용하기](https://github.com/aisolab/scala101/wiki/09-1.-%EB%B3%80%EA%B2%BD%EB%B6%88%EA%B0%80%EB%8A%A5%ED%95%98%EA%B2%8C-%EC%BB%AC%EB%A0%89%EC%85%98-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0)
 2. [예외처리](https://github.com/aisolab/scala101/wiki/09-2.-%EC%98%88%EC%99%B8%EC%B2%98%EB%A6%AC)
-3. [사용자 입력]()
+3. [사용자 입력](https://github.com/aisolab/scala101/wiki/09-3.-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9E%85%EB%A0%A5)
 4. [Either]()
 5. [파일 입출력]()
 6. [접근 제한자]()
